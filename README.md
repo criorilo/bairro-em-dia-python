@@ -67,3 +67,24 @@ Os testes verificam a tabela hash, o grafo e o algoritmo de Floyd-Warshall.
 
 Murilo Henrique Vieira Cruz  
 RM: 563743
+
+
+## Como funciona a Programação Dinâmica
+
+O projeto utiliza o algoritmo de Floyd-Warshall para encontrar os menores caminhos entre todos os pontos do bairro.
+
+O algoritmo utiliza programação dinâmica porque resolve o problema considerando caminhos intermediários e aproveita os resultados já calculados para atualizar as menores distâncias.
+
+Para cada combinação de origem e destino, verifica se passar por um terceiro ponto oferece uma distância menor.
+
+A fórmula utilizada é:
+
+D[i][j] = min(D[i][j], D[i][k] + D[k][j])
+
+Onde:
+- i representa o ponto de origem.
+- j representa o ponto de destino.
+- k representa o ponto intermediário.
+- D representa a matriz de distâncias.
+
+A complexidade de tempo do algoritmo é O(V³), sendo V a quantidade de vértices do grafo.
